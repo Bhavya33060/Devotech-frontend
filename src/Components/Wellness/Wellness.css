@@ -1,0 +1,68 @@
+.wellness-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.wellness-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 25px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(147, 51, 234, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wellness-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 24px rgba(147, 51, 234, 0.2);
+}
+
+.wellness-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+.wellness-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #e91e63, #9c27b0, #2196f3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shine 3s infinite linear;
+}
+
+@keyframes shine {
+  0% {
+    background-position: 0%;
+  }
+  100% {
+    background-position: 100%;
+  }
+}
+.wellness-subtitle {
+  text-align: center;
+  font-size: 1.25rem;
+  color: #6a1b9a;
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+.wellness-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #e91e63, #9c27b0, #2196f3);
+  background-size: 200% auto; /* ✨ Needed for smooth animation */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shine 3s infinite linear;
+}

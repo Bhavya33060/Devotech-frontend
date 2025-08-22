@@ -1,0 +1,75 @@
+.tracker-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 50px 20px;
+  text-align: center;
+  background: linear-gradient(to right, #ffe6f0, #f3e5f5);
+  border-radius: 20px;
+}
+
+.back-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: #9c27b0;
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.tracker-title {
+  font-size: 3rem;
+  color: #e91e63;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.tracker-img {
+  max-width: 100%;
+  border-radius: 15px;
+  margin: 20px 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.tracker-desc {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.tracker-features {
+  list-style: none;
+  padding-left: 0;
+  text-align: left;
+  max-width: 600px;
+  margin: auto;
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.8;
+}
+
+.tracker-cta {
+  margin-top: 40px;
+}
+
+.tracker-highlight {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #6a1b9a;
+}
+
+.buy-now-btn {
+  margin-top: 15px;
+  padding: 12px 30px;
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.buy-now-btn:hover {
+  background-color: #c2185b;
+}

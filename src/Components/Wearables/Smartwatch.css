@@ -1,0 +1,97 @@
+.smartwatch-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #fbe4f9, #e3d3ff);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  text-decoration: none;
+  color: #9c27b0;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+.back-btn:hover {
+  color: #e91e63;
+}
+
+.smartwatch-title {
+  font-size: 2.7rem;
+  font-weight: 800;
+  background: linear-gradient(to right, #e91e63, #9c27b0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 25px;
+}
+
+.smartwatch-img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.smartwatch-desc {
+  font-size: 1.2rem;
+  color: #4a148c;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.smartwatch-section {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.smartwatch-section h2 {
+  color: #6a1b9a;
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+}
+
+.smartwatch-features,
+.smartwatch-usage {
+  list-style: none;
+  padding: 0;
+  font-size: 1.1rem;
+  color: #6a1b9a;
+}
+
+.smartwatch-features li,
+.smartwatch-usage li {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.smartwatch-cta {
+  margin-top: 40px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* ✅ Only Buy Now button remains */
+.buy-now-btn {
+  background-color: #ff80df;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.buy-now-btn:hover {
+  background-color: #d81b60;
+}

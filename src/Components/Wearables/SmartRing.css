@@ -1,0 +1,87 @@
+.wearable-detail-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: linear-gradient(to right, #fce4ec, #ede7f6);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.wearable-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #8e24aa;
+  margin-bottom: 20px;
+}
+
+.wearable-image {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.wearable-description {
+  font-size: 18px;
+  color: #4a148c;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.wearable-features {
+  list-style: none;
+  padding-left: 0;
+  text-align: left;
+  color: #6a1b9a;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.wearable-features li {
+  margin: 10px 0;
+  padding-left: 25px;
+  position: relative;
+}
+
+.wearable-features li::before {
+  content: "✔";
+  color: #ab47bc;
+  position: absolute;
+  left: 0;
+}
+
+.wearable-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.back-btn {
+  color: #6a1b9a;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.buy-btn {
+  padding: 12px 24px;
+  background-color: #ab47bc;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.buy-btn:hover {
+  background-color: #8e24aa;
+}

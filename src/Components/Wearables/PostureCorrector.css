@@ -1,0 +1,74 @@
+.wearable-detail {
+  background: #fef0f9;
+  padding: 50px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(147, 51, 234, 0.1);
+}
+
+.wearable-title {
+  font-size: 36px;
+  color: #9c27b0;
+  margin-bottom: 20px;
+}
+
+.wearable-img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 16px;
+  margin-bottom: 25px;
+}
+
+.wearable-description {
+  font-size: 18px;
+  color: #444;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.wearable-features {
+  list-style: none;
+  padding: 0;
+  font-size: 18px;
+  color: #6a1b9a;
+  margin-bottom: 30px;
+}
+
+.wearable-features li::before {
+  content: "✔ ";
+  color: #9c27b0;
+}
+
+.back-btn {
+  display: inline-block;
+  background-color: #ff80df;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #9b59b6;
+}
+
+.buy-now-btn {
+  background-color: #ff80df;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.buy-now-btn:hover {
+  background-color: #d81b60;
+}
