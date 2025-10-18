@@ -26,6 +26,7 @@ import HydrationReminderBand from "./Components/Wearables/HydrationReminderBand"
 import ThermalFitnessBand from "./Components/Wearables/ThermalFitnessBand";
 import BuyNow from "./Components/Wearables/buynow";  
 import OrderSuccess from "./Components/Wearables/OrderSuccess";
+import Payment from "./Components/Wearables/Payment";
 
 const App = () => {
   const menuStyle = {
@@ -92,7 +93,7 @@ const App = () => {
         <Route path="/wearables/smartwatch" element={<Smartwatch />} />
         <Route path="/wearables/smartwatch/manual" element={<UserManual />} />
 <Route path="/order-success" element={<OrderSuccess />} />
-        {/* ✅ Buy Now Page */}
+      <Route path="/payment" element={<Payment />} />
         <Route path="/buy-now" element={<BuyNow />} />
 
         {/* Fallback for undefined routes */}

@@ -77,9 +77,9 @@ const BuyNow = () => {
           className="confirm-btn"
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.95 }}
-          onClick={() =>
-            navigate("/order-success", { state: { name, price, image } })
-          }
+         onClick={() =>
+       navigate("/payment", { state: { name, price, image, features } })
+         }
         >
           ✅ Confirm Purchase
         </motion.button>
